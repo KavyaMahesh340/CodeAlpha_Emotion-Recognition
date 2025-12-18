@@ -1,11 +1,4 @@
-"""
-Emotion Recognition from Speech - CodeAlpha ML Internship Task 2
-Author: [Your Name]
-Date: December 2025
 
-This script implements emotion recognition from speech audio using deep learning
-and speech signal processing techniques (MFCCs, CNNs, RNNs, LSTMs).
-"""
 
 import numpy as np
 import pandas as pd
